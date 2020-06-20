@@ -1,0 +1,3 @@
+Welcome to the automatic_functionality_detection wiki!
+
+In this project we are trying to predict the functionality of a stripped binary using neural network. The first approach was using symbolic execution with [angr](http://angr.io/api-doc/index.html) to build paths for the neural network, similar to the expected output( AST path's).we added more information, first we used all the immediate values as a constant value(IMM), than we tried to mark all reading from memory as constant (MEM). all of these did not improve the last result that we had. latsly we decided to shift the effort- instead of trying to fit the data that we got using angr, we decided to use decompiler, and slightly change the decommpilation output.
